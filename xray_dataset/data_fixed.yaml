@@ -1,0 +1,16 @@
+names:
+- class_0
+- class_1
+- class_2
+- class_3
+- class_4
+nc: 5
+roboflow:
+  license: CC BY 4.0
+  project: x-ray-baggage-detection
+  url: https://universe.roboflow.com/malek-mhnrl/x-ray-baggage-detection/dataset/1
+  version: 1
+  workspace: malek-mhnrl
+test: /home/ksathwik/projects/yolo/xray_dataset/test/images
+train: /home/ksathwik/projects/yolo/xray_dataset/train/images
+val: /home/ksathwik/projects/yolo/xray_dataset/valid/images
